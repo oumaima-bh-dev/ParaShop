@@ -17,8 +17,8 @@ Projet de stage : conception et développement d’une plateforme web de gestion
 Le dossier cible indiqué est :
 
 ```text
-C:\wamp64\www\dev_web\app_stage
-http://localhost/dev_web/app_stage/
+C:\wamp64\www\dev_web\ParaShop
+http://localhost/dev_web/ParaShop/
 ```
 
 Dans WAMP, importer :
@@ -36,14 +36,14 @@ app/config.php
 
 ## Comptes de démonstration
 
-Mot de passe pour tous les comptes :
+Mot de passe pour l'Admin :
 
 ```text
 password123
 ```
 
 - Admin : `admin@parashop.test`
-- Client : `client@parashop.test`
+
 
 ## Fonctionnalités
 
@@ -64,52 +64,8 @@ password123
 - Dashboard : chiffre d’affaires, commandes, clients, ruptures, ventes par période, top produits, statuts
 - API REST avec JWT
 
-## API REST
 
-Connexion JWT :
-
-```http
-POST /api/auth/login
-Content-Type: application/json
-
-{
-  "email": "client@parashop.test",
-  "password": "password123"
-}
-```
-
-Produits :
-
-```http
-GET /api/products
-GET /api/products/1
-```
-
-Commandes avec JWT :
-
-```http
-GET /api/orders
-Authorization: Bearer TOKEN
-```
-
-Créer une commande :
-
-```http
-POST /api/orders
-Authorization: Bearer TOKEN
-Content-Type: application/json
-
-{
-  "name": "Client Demo",
-  "email": "client@parashop.test",
-  "phone": "+212 600 000 002",
-  "address": "12 Rue Santé, Casablanca",
-  "payment_method": "cash_on_delivery",
-  "items": [
-    { "id": 1, "qty": 2 }
-  ]
-}
-```
+  
 
 ## Notes sécurité
 
