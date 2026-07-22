@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" role="img" aria-label="Produit parapharmacie">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#fffaf1"/>
+      <stop offset="1" stop-color="#edf6d8"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" x2="1">
+      <stop stop-color="#ffe7ec"/>
+      <stop offset="1" stop-color="#f57f98"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" x2="1">
+      <stop stop-color="#edf6d8"/>
+      <stop offset="1" stop-color="#7aa447"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="650" fill="url(#bg)"/>
+  <circle cx="470" cy="285" r="210" fill="#ffffff" opacity=".65"/>
+  <ellipse cx="455" cy="500" rx="210" ry="36" fill="#d7b893" opacity=".22"/>
+  <rect x="360" y="190" width="125" height="275" rx="30" fill="#fff8f0" stroke="#eee3d8" stroke-width="8"/>
+  <rect x="405" y="138" width="38" height="58" rx="10" fill="#ead5c3"/>
+  <rect x="512" y="230" width="125" height="235" rx="34" fill="url(#green)" stroke="#ffffff" stroke-width="8"/>
+  <rect x="445" y="395" width="165" height="84" rx="30" fill="#fffaf1" stroke="#ead7c5" stroke-width="8"/>
+  <rect x="255" y="292" width="80" height="174" rx="22" fill="url(#pink)" stroke="#ffffff" stroke-width="8"/>
+  <path d="M304 245c0-32 18-47 32-47s32 15 32 47" fill="none" stroke="#f57f98" stroke-width="18" stroke-linecap="round"/>
+  <path d="M670 205c60-34 98 22 49 61-62 49-107-17-49-61z" fill="#7aa447"/>
+  <path d="M670 292c48-24 77 20 39 51-48 39-84-12-39-51z" fill="#5f8431"/>
+  <text x="450" y="575" text-anchor="middle" font-family="Segoe UI, Arial" font-size="42" font-weight="700" fill="#5f8431">ParaShop</text>
+</svg>

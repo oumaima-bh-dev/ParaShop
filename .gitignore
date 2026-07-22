@@ -1,0 +1,4 @@
+/vendor/
+/.env
+/uploads/products/*
+!/uploads/products/.htaccess
