@@ -13,11 +13,6 @@ Projet de stage : conception et développement d’une plateforme web de gestion
 
 ## Installation WAMP
 
-Le projet a été généré dans :
-
-```text
-C:\Users\Dell\Documents\Codex\app_stage
-```
 
 Le dossier cible indiqué est :
 
